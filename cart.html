@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Shop | Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+  <!-- Navigation bar shown on every page -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">Simple Shop</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart <span id="cartCount">0</span></a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <!-- Cart section -->
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <h1>Shopping Cart</h1>
+        </div>
+      </div>
+
+      <div class="cart-layout">
+        <!-- Cart items are added here with JavaScript -->
+        <div class="cart-items" id="cartItems"></div>
+        <!-- Small order summary -->
+        <aside class="summary-card">
+          <h2>Order Summary</h2>
+          <p>Total items: <span id="totalItems">0</span></p>
+          <p>Total price: <strong id="cartTotal">$0.00</strong></p>
+          <a href="checkout.html" class="button full-width">Proceed to Checkout</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

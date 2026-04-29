@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Shop | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <!-- Navigation bar shown on every page -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">Simple Shop</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart <span id="cartCount">0</span></a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Intro section for the homepage -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Shop simple, stylish everyday products.</h1>
+        <p>Browse beginner-friendly demo products, add them to your cart and complete a sample checkout flow.</p>
+        <a href="products.html" class="button">Shop Now</a>
+      </div>
+      <div class="hero-card">
+        <h2>Why this demo works</h2>
+        <ul>
+          <li>Responsive layout for mobile and desktop</li>
+          <li>Cart saved with localStorage</li>
+          <li>Separate products, cart and checkout pages</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Product cards are added here with JavaScript -->
+    <section class="section">
+      <div class="section-heading">
+        <h2>Featured Products</h2>
+        <a href="products.html">View all products</a>
+      </div>
+      <div class="product-grid" id="featuredProducts"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
